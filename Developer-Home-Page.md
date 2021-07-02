@@ -1,4 +1,4 @@
-This page provides information on developing the Magic Lantern Android Studio roles.jar library.
+This page provides information on developing the Magic Lantern Android Studio **roles.jar** library.
 
 # Table of Contents
 
